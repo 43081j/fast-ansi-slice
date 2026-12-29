@@ -35,13 +35,13 @@
     "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "premove": "^4.0.0",
     "prettier": "^3.10.3",
     "slice-ansi": "^10.0.1",
-    "tinybench": "^6.2.5",
+    "tinybench": "^6.2.6",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
     "@ansi-tools/parser": "^1.1.0"
